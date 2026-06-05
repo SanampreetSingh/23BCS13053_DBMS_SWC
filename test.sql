@@ -46,11 +46,11 @@ VALUES
 (999, 5555, 'sign-in', '2022-07-20 12:00:00');
 
 
-Select 6 as month,(
+Select 7 as month,(
 Select count(distinct user_id) as monthly_active_users from 
 user_actions as A 
-where user_id in (Select user_id from user_actions where A.user_id = user_id and event_date between '2022-06-01 12:00:00' and '2022-06-30 12:00:00') 
-and (( event_date> '2022-05-01 12:00:00' and event_date<'2022-06-01 12:00:00') or (event_date> '2022-07-01 12:00:00' and event_date<'2022-08-01 12:00:00'))
+where user_id in (Select user_id from user_actions where A.user_id = user_id and event_date between '2022-07-01 12:00:00' and '2022-07-30 12:00:00') 
+and (( event_date> '2022-06-01 12:00:00' and event_date<'2022-07-01 12:00:00') or (event_date> '2022-08-01 12:00:00' and event_date<'2022-09-01 12:00:00'))
 )
 
 
