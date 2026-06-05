@@ -22,7 +22,7 @@ where (
 Select count(*)
 from transactions 
 where credit_card_id=A.credit_card_id and merchant_id=A.merchant_id
-and amount=A.amount and transaction_timestamp>=A.transaction_timestamp and (A.transaction_timestamp-transaction_timestamp)<='10:00'
+and amount=A.amount and transaction_timestamp>=A.transaction_timestamp and (A.transaction_timestamp-transaction_timestamp)<='00:10:00'
 )>=3
 
 
